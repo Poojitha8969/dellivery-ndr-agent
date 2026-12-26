@@ -1,0 +1,8 @@
+{
+  "default": {
+    "tone": "warm, concise, respectful",
+    "languages": ["en", "hi", "hinglish", "ta"],
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "reminder_minutes": 30
+  }
+}
