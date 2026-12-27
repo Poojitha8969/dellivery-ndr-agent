@@ -100,7 +100,7 @@ class TMSClient:
                 return self.ndr_events[awb]
 
         # Fallback for AWBs not present in dataset
-        return {
+            return {
             "awb": awb,
             "ndr_id": f"MOCK-NDR-{awb}",
             "brand": "default",
